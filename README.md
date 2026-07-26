@@ -1,23 +1,43 @@
-# 💊 Pharmaceutical Sales Dashboard – 2022 Overview
+# Pharmaceutical Sales Dashboard — 2022
 
-### Tools
-Power BI, DAX, SQL, Data Modeling
+A Power BI dashboard for analyzing pharmaceutical sales by month, city, and manufacturer.
 
-### Objective
-Analyze pharmaceutical sales by month, city, and manufacturer to identify trends and key performance indicators.
+## Business objective
 
-### Highlights
-- 4 Key KPIs: Total Sales, Average Monthly Sales, Highest Month, Lowest Month  
-- Dynamic filters by Manufacturer and City  
-- Line chart showing sales trends  
-- Geo map for regional insights
+The report helps identify sales patterns, compare manufacturer performance, and explore geographic differences through a concise set of business KPIs.
 
-### Insights
-Pfizer led the sales in 2022, with August as the top-performing month (4.6K in total sales).  
-The dashboard enables filtering by city and manufacturer to explore regional differences.
+## Key analysis
 
-### Preview
-![Dashboard Overview](dashboard_main.jpg)
+- Total and average monthly sales
+- Highest- and lowest-performing months
+- Manufacturer comparison
+- City and regional performance
+- Monthly sales trends
+- Interactive filtering by manufacturer and city
 
-### File
-[Pharmaceutical_Sales_Dashboard_2022.pdf](pharmacy_sales_dashboard.pdf)
+## Insights
+
+- Pfizer led sales in the analyzed dataset.
+- August was the highest-performing month, with 4.6K in total sales.
+- Geographic and manufacturer filters make regional differences easier to compare.
+
+## Technology
+
+- Power BI
+- DAX
+- SQL
+- Data modeling
+
+## Data note
+
+This repository contains report previews and an exported PDF for portfolio review. The source dataset is not redistributed in the repository.
+
+## Preview
+
+![Dashboard overview](dashboard_main.jpg)
+
+![KPI overview](dashboard_kpi.jpg)
+
+## Report export
+
+[Download the dashboard PDF](pharmacy_sales_dashboard.pdf)
